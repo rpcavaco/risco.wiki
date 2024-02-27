@@ -52,7 +52,7 @@ Be specially aware of preparations for defining and creating the RISCO's schema 
 
 #### Configuring the backend to serve PostGIS tables
 
-
+Please follow steps outlined in this (link TBD) section.
 
 -----
 

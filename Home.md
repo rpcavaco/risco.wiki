@@ -1,7 +1,7 @@
 
 # RISCO Wiki
 
-This is the hub repository for **RISCO Web Maps (V2[^1])** client libraries and server software.
+This is the hub repository for **RISCO Web Maps (V2[1])** client libraries and server software.
 
 **RISCO Web Maps** is a generic browser-based 2D GIS data visualisation and editing solution oriented for responsiveness and mobile support.
 
@@ -43,4 +43,4 @@ RISCO client can consume other [data sources](rpcavaco/riscojs_v2?tab=readme-ov-
 
 **Notes**
 
-[^1]: V2 stands for "Version 2": current RISCO evolved from a much more limited preceding package.
+[1]: V2 stands for "Version 2": current RISCO evolved from a much more limited preceding package.
